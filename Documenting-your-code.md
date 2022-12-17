@@ -1,3 +1,5 @@
+## Docstrings
+
 All functions and classes in this library should contain docstrings. Although Sphinx requires using the reStructuredText format for docstrings, we will be using Google style docstrings as they provide a clearer interface. We can easily convert these into reStructuredText when generating docs with Sphinx, by using extensions such as `napoleon`.
 
 Here's a comparison of the different styles:
@@ -46,3 +48,7 @@ def test_function_restructured_text(a, b):
 	:return:  
 	"""
 ```
+
+## Typehints
+
+Make sure to include type hints in all your class and function definitions - no exceptions.
