@@ -1,0 +1,1 @@
+Every new submitted code should come with test cases. We use `unittest` to accomplish this. Check the `tests/` directory to look for examples.
