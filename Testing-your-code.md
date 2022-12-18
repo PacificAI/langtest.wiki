@@ -16,4 +16,4 @@ To run a specific test, do the following from the root dir of this repo:
 
 2. `pip install -e .`
 
-3. `python -m unittest -v tests.name_of_your_test_file`
+3. `python -m unittest -v test.name_of_your_test_file`
