@@ -7,7 +7,7 @@ To run all tests after developing a new feature, do the following from the root 
 
 2. `pip install -e .`
 
-3. `python -m unittest discover`
+3. `python -m unittest discover -s ./tests`
 
 
 To run a specific test, do the following from the root dir of this repo:
@@ -16,4 +16,4 @@ To run a specific test, do the following from the root dir of this repo:
 
 2. `pip install -e .`
 
-3. `python -m unittest -v test.name_of_your_test_file.NameOfTestClass`
+3. `python -m unittest test.name_of_your_test_file.NameOfTestClass`
