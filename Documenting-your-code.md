@@ -51,4 +51,4 @@ def test_function_restructured_text(a, b):
 
 ## Typehints
 
-Make sure to include type hints in all your class and function definitions - no exceptions.
+Make sure to include type hints in all your class and function definitions.
