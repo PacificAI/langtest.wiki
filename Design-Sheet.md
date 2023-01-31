@@ -1,3 +1,3 @@
 A design sheet is a spreadsheet that contains all of the class information, including parameters, subclasses, method functionalities, and responsibilities.
 
-The spreadsheet can be obtained here. [nlptest design sheet](https://johnsnowlabs-my.sharepoint.com/:x:/p/kalyan/EXuXNNxkmMlLt3QVdu7ha9oBcdp2AxI7vOwZTuftOhGrpQ)
+The spreadsheet can be obtained here. [nlptest design sheet](https://johnsnowlabs.sharepoint.com/:x:/r/sites/nlptest-Development/_layouts/15/doc2.aspx?sourcedoc=%7B67A983D3-58ED-4B10-98F8-719E1CBA17BD%7D&file=nlptest%20features.xlsx&action=edit&mobileredirect=true&wdPreviousSession=948eb017-ef29-41bf-89e1-8dc4168a9610&wdOrigin=TEAMS-ELECTRON.teams.undefined)
