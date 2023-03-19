@@ -12,10 +12,10 @@
 1. Edit the version name in the `setup.py` file
 2. Test installing your package locally by running `pip install -e .` from the project's root directory
 3. If install is successful, run unit tests in release branch
-4. If all tests pass, upload the stable release to PyPI (steps detailed below) - ** ⚠️ overwriting a release is basically impossible, so at this point you should be certain your package is fully functioning before uploading it**
+4. If all tests pass, upload the stable release to PyPI (steps detailed below) - **⚠️ overwriting a release is basically impossible, so at this point you should be certain your package is fully functioning before uploading it**
 5. Test & use your release with `pip install nlptest==version-name` 
 6. Create a new release on GitHub repo with release notes (steps detailed below)
-7. Announce release in GitHub discussion board and on socials 
+7. Announce release on socials
 
 
 ### Preparing a release
@@ -61,5 +61,12 @@ This should be the version name. Example: `1.0.0`
 **Step 2: Pick the target branch**
 For a stable release, this should be `main`.
 
-**Step 3: **
+**Step 3: Give it a title**
+This should be in the following format: `John Snow Labs NLP Test 1.0.0`
 
+**Step 4: Write release notes**
+This has to be done well before the release is created. [Here is an example](https://github.com/JohnSnowLabs/spark-nlp/releases/tag/4.3.2) of good release notes.
+
+**Step 5: Tick off "Create a discussion for this release"**
+
+**Step 6: Publish release**
