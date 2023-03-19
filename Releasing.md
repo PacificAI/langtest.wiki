@@ -1,5 +1,23 @@
 ## Releasing 
 
+### Pre-release steps to follow
+1. Edit the version name in the `setup.py` file
+2. Test installing your package locally by running `pip install -e .` from the project's root directory
+3. If install is successful, run unit tests in release branch
+4. If all tests pass, upload the beta release or release candidate to PyPI (steps detailed below)
+5. Test & use your release with `pip install nlptest==version-name --pre` (don't forget the `--pre` flag)
+6. Iterate as many times as necessary. If satisfied with release tests, proceed to stable release.
+
+### Stable release steps to follow
+1. Edit the version name in the `setup.py` file
+2. Test installing your package locally by running `pip install -e .` from the project's root directory
+3. If install is successful, run unit tests in release branch
+4. If all tests pass, upload the stable release to PyPI (steps detailed below) - ** ⚠️ overwriting a release is basically impossible, so at this point you should be certain your package is fully functioning before uploading it**
+5. Test & use your release with `pip install nlptest==version-name` 
+6. Create a new release on GitHub repo with release notes (steps detailed below)
+7. Announce release in GitHub discussion board and on socials 
+
+
 ### Preparing a release
 
 #### Version naming
@@ -10,15 +28,10 @@ Examples:
 - Release candidate: `version="1.0.0-rc.1"`
 - Stable release: `version="1.0.0"`
 
-#### Branches
-Releases should be made from `release/` branches. Once the stable release is up and running on PyPI, the `release/` branch can be merged into `main`. 
+This naming convention applies to both the PyPI uploads and the GitHub release tag names.
 
-#### Steps to follow
-1. Test installing your package locally by running `pip install -e .` from the project's root directory
-2. If install is successful, run unit tests in release branch
-3. If all tests pass, upload the beta release or release candidate to PyPI
-4. Test & use your release with `pip install nlptest==version-name --pre` (don't forget the `--pre` flag)
-5. Iterate as many times as necessary, if satisfied with release
+#### Branches
+Releases should be made from `release/` branches. Once the stable release is up and running on PyPI, the `release/` branch can be merged into `main`.
 
 
 ### Uploading the release to PyPI
@@ -40,4 +53,13 @@ twine upload dist/*
 ```
 
 You'll be prompted to enter your PyPI username and password.
+
+### Creating a release on GitHub
+**Step 1: Create a new tag name**
+This should be the version name. Example: `1.0.0`
+
+**Step 2: Pick the target branch**
+For a stable release, this should be `main`.
+
+**Step 3: **
 
