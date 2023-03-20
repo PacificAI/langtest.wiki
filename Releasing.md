@@ -1,4 +1,4 @@
-## Releasing 📮 
+# Releasing 📮 
 
 ### Pre-release steps to follow
 1. Edit the version name in the `setup.py` file
