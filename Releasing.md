@@ -1,6 +1,6 @@
 # Release Steps 📮 
 
-## 1. Pre-release steps to follow
+## Pre-release steps to follow
 1. Edit the version name in the `setup.py` file
 2. Test installing your package locally by running `pip install -e .` from the project's root directory
 3. If install is successful, run unit tests in release branch
@@ -8,7 +8,7 @@
 5. Test & use your release with `pip install nlptest==version-name --pre` (don't forget the `--pre` flag)
 6. Iterate as many times as necessary. If satisfied with release tests, proceed to stable release.
 
-## 2. Stable release steps to follow
+## Stable release steps to follow
 1. Edit the version name in the `setup.py` file
 2. Test installing your package locally by running `pip install -e .` from the project's root directory
 3. If install is successful, run unit tests in release branch
@@ -17,9 +17,9 @@
 6. Create a new release on GitHub repo with release notes (steps detailed below)
 7. Announce release on socials
 
-# Guidelines
+# Guidelines 📐 
 
-## 1. Preparing a release
+## Preparing a release
 
 ### Version naming
 Semantic Versioning guidelines are as follows: `MAJOR.MINOR.PATCH-IDENTIFIER.NUMBER`
@@ -35,7 +35,7 @@ This naming convention applies to both the PyPI uploads and the GitHub release t
 Releases should be made from `release/` branches. Once the stable release is up and running on PyPI, the `release/` branch can be merged into `main`.
 
 
-## 2. Uploading the release to PyPI
+## Uploading the release to PyPI
 
 **Step 1: Package the nlptest Python package**
 
@@ -55,7 +55,9 @@ twine upload dist/*
 
 You'll be prompted to enter your PyPI username and password.
 
-## 3. Creating a release on GitHub
+
+## Creating a release on GitHub
+
 **Step 1: Create a new tag name**
 This should be the version name. Example: `1.0.0`
 
