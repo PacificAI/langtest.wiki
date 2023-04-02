@@ -120,7 +120,7 @@ conda activate nlptest_r<version>
 conda install  --update-deps --use-local <local package>
 python
 from nlptest import Harness
-Harness('ner', model='dslim/bert-base-NER', hub='huggingface').generate().run().report()
+Harness(task='ner', model='dslim/bert-base-NER', hub='huggingface').generate().run().report()
 ```
 
 ### Upload
