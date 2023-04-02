@@ -107,7 +107,7 @@ Build `nlptest` from the latest PyPI tar:
 
 ```bash
 cd conda/
-conda build . --python=3.7 && conda build . --python=3.8 && conda build . --python=3.9
+conda build . --python=3.7 && conda build . --python=3.8
 ```
 
 ### Test
