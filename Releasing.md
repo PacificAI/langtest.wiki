@@ -115,7 +115,7 @@ conda build . --python=3.7 && conda build . --python=3.8
 Create a new anaconda venv and test the package locally before uploading.       
 If this runs error free, the package an be uploaded to anaconda      
 ```bash
-conda create -n nlptest_r<version>  -v py3.7
+conda create -n nlptest_r<version>  python=3.7
 conda activate nlptest_r<version>
 conda install  --update-deps --use-local <local package>
 python
