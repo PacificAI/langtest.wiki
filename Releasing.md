@@ -20,7 +20,7 @@
 
 # Guidelines 📐 
 
-## Preparing a release
+## 🧑‍🍳 Preparing a release
 
 ### Version naming
 Semantic Versioning guidelines are as follows: `MAJOR.MINOR.PATCH-IDENTIFIER.NUMBER`
@@ -36,7 +36,7 @@ This naming convention applies to both the PyPI uploads and the GitHub release t
 Releases should be made from `release/` branches. Once the stable release is up and running on PyPI, the `release/` branch can be merged into `main`.
 
 
-## Uploading the release to PyPI
+## 📦 Uploading the release to PyPI
 
 **Step 1: Package the nlptest Python package**
 
@@ -56,7 +56,7 @@ twine upload dist/*
 
 You'll be prompted to enter your PyPI username and password.
 
-## Releasing on Anaconda
+## 🐍 Releasing on Anaconda
 
 ### Setup
 
@@ -137,7 +137,7 @@ Install spark-nlp by using conda:
 conda install -c johnsnowlabs spark-nlp
 ```
 
-## Creating a release on GitHub
+## 💻 Creating a release on GitHub
 
 **Step 1: Create a new tag name**
 This should be the version name. Example: `1.0.0`
