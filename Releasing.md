@@ -55,6 +55,86 @@ twine upload dist/*
 
 You'll be prompted to enter your PyPI username and password.
 
+## Releasing on Anaconda
+
+### Setup
+
+Before you start, install anaconda-client and conda-build:
+
+```bash
+conda install anaconda-client conda-build
+```
+
+Make sure you are logged in as JohnSnowLabs
+
+```bash
+conda login
+```
+
+### Build
+
+Create  nlp-<version>.tar.gz
+Run the following in the root of the nlptest project to create the .tar.gz file which is contained in the /dist folder.
+
+```bash
+python setup.py sdist bdist_wheel 
+```
+
+Purge the previous builds:
+
+```bash
+conda build purge
+```
+
+Turn off auto-upload:
+
+```bash
+conda config --set anaconda_upload no
+```
+
+Update the values in meta.yaml: 
+fn, url and sha256 need to be updated to the values of the tar.gz PyPI upload or file
+
+Make sure you have these channels added
+
+```bash
+conda config --env --add channels johnsnowlabs
+conda config --env --add channels conda-forge
+```
+
+Build `nlptest` from the latest PyPI tar:
+
+```bash
+conda build . --python=3.7 && conda build . --python=3.8 && conda build . --python=3.9
+```
+
+### Test
+
+Create a new anaconda venv and test the package locally before uploading.       
+If this runs error free, the package an be uploaded to anaconda      
+```bash
+conda create -n nlptest_r<version>  -v py3.7
+conda activate nlptest_r<version>
+conda install  --update-deps --use-local <local package>
+python
+from nlptest import Harness
+Harness('ner', model='dslim/bert-base-NER', hub='huggingface').generate().run().report()
+```
+
+### Upload
+Example of uploading Conda package to Anaconda Cloud:
+
+```bash
+anaconda upload /home/user/anaconda3/conda-bld/noarch/nlptest-1.0.0-py37_0.tar.bz2
+```
+
+## Install
+
+Install spark-nlp by using conda:
+
+```bash
+conda install -c johnsnowlabs spark-nlp
+```
 
 ## Creating a release on GitHub
 
