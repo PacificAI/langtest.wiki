@@ -130,7 +130,7 @@ Example of uploading Conda package to Anaconda Cloud:
 anaconda upload /home/user/anaconda3/conda-bld/noarch/nlptest-1.0.0-py37_0.tar.bz2
 ```
 
-## Install
+### Install
 
 Install spark-nlp by using conda:
 
