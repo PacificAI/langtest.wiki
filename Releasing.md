@@ -103,11 +103,11 @@ conda config --env --add channels johnsnowlabs
 conda config --env --add channels conda-forge
 ```
 
-Build `nlptest` from the latest PyPI tar:
+Build `nlptest` from the latest PyPI tar (**note: this takes ~30mns locally**):
 
 ```bash
 cd conda/
-conda build . --python=3.7 && conda build . --python=3.8
+conda build . --python=3.7 && conda build . --python=3.8 && conda build . --python=3.9
 ```
 
 ### Test
@@ -124,10 +124,12 @@ Harness(task='ner', model='dslim/bert-base-NER', hub='huggingface').generate().r
 ```
 
 ### Upload
-Example of uploading Conda package to Anaconda Cloud:
+Upload all python versions of the Conda package to Anaconda Cloud:
 
 ```bash
-anaconda upload /home/user/anaconda3/conda-bld/noarch/nlptest-1.0.0-py37_0.tar.bz2
+anaconda upload ~/opt/anaconda3/conda-bld/noarch/nlptest-1.0.0-py37_0.tar.bz2
+anaconda upload ~/opt/anaconda3/conda-bld/noarch/nlptest-1.0.0-py38_0.tar.bz2
+anaconda upload ~/opt/anaconda3/conda-bld/noarch/nlptest-1.0.0-py39_0.tar.bz2
 ```
 
 ### Install
