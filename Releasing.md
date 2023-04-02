@@ -23,7 +23,7 @@
 ## 🧑‍🍳 Preparing a release
 
 ### Version naming
-Semantic Versioning guidelines are as follows: `MAJOR.MINOR.PATCH-IDENTIFIER.NUMBER`
+Semantic Versioning guidelines are as follows: `MAJOR.MINOR.PATCH.IDENTIFIER.NUMBER`
 
 Examples:
 - Beta release: `version="1.0.0.beta.1"`
