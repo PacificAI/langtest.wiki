@@ -36,7 +36,7 @@ This naming convention applies to both the PyPI uploads and the GitHub release t
 Releases should be made from `release/` branches. Once the stable release is up and running on PyPI, the `release/` branch can be merged into `main`.
 
 
-## 📦 Uploading the release to PyPI
+## 📦 Releasing on PyPI
 
 **Step 1: Package the nlptest Python package**
 
@@ -138,7 +138,7 @@ Install spark-nlp by using conda:
 conda install -c johnsnowlabs spark-nlp
 ```
 
-## 💻 Creating a release on GitHub
+## 💻 Releasing on GitHub
 
 **Step 1: Create a new tag name**
 This should be the version name. Example: `1.0.0`
