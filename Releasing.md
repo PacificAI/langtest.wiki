@@ -26,8 +26,8 @@
 Semantic Versioning guidelines are as follows: `MAJOR.MINOR.PATCH-IDENTIFIER.NUMBER`
 
 Examples:
-- Beta release: `version="1.0.0-beta.1"`
-- Release candidate: `version="1.0.0-rc.1"`
+- Beta release: `version="1.0.0.beta.1"`
+- Release candidate: `version="1.0.0.rc.1"`
 - Stable release: `version="1.0.0"`
 
 This naming convention applies to both the PyPI uploads and the GitHub release tag names.
