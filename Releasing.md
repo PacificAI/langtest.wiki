@@ -140,7 +140,7 @@ anaconda upload ~/opt/anaconda3/conda-bld/noarch/nlptest-1.0.0-py39_0.tar.bz2
 Install spark-nlp by using conda:
 
 ```bash
-conda install -c johnsnowlabs spark-nlp
+conda install -c johnsnowlabs nlptest
 ```
 
 ## 💻 Releasing on GitHub
