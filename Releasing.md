@@ -38,7 +38,10 @@ Releases should be made from `release/` branches. Once the stable release is up 
 
 ## 📦 Releasing on PyPI
 
-**Step 1: Package the nlptest Python package**
+**Step 1: Clear previous builds**
+Make sure the `dist/`directory is empty.
+
+**Step 2: Package the nlptest Python package**
 
 In the project's root directory, run:
 ```
@@ -156,4 +159,6 @@ This has to be done well before the release is created. [Here is an example](htt
 
 **Step 5: Tick off "Create a discussion for this release"**
 
-**Step 6: Publish release**
+**Step 6: Upload .tar.gz file from `dist/` folder**
+
+**Step 7: Publish release**
