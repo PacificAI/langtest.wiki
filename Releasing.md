@@ -77,7 +77,7 @@ conda login
 
 ### Build
 
-Create  nlp-<version>.tar.gz
+Create  the .tar.gz file.
 Run the following in the root of the nlptest project to create the .tar.gz file which is contained in the /dist folder.
 
 ```bash
