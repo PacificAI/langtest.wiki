@@ -14,7 +14,7 @@
 3. If install is successful, run unit tests in release branch
 4. If all tests pass, upload the stable release to PyPI (steps detailed below) - **⚠️ overwriting a release is basically impossible, so at this point you should be certain your package is fully functioning before uploading it**
 5. Test & use your release with `pip install nlptest==version-name` 
-6. Release on Anaconda
+6. Edit fn, url and sha256 in `meta.yml` file & release on Anaconda
 7. Create a new release on GitHub repo with release notes (steps detailed below)
 8. Announce release on socials
 
