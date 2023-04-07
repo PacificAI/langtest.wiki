@@ -120,7 +120,7 @@ If this runs error free, the package an be uploaded to anaconda
 ```bash
 conda create -n nlptest_r<version>  python=3.7
 conda activate nlptest_r<version>
-conda install  --update-deps --use-local <local package>
+conda install  --update-deps --use-local nlptest
 python
 from nlptest import Harness
 Harness(task='ner', model='dslim/bert-base-NER', hub='huggingface').generate().run().report()
