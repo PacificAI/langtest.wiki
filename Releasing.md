@@ -9,7 +9,7 @@
 6. Iterate as many times as necessary. If satisfied with release tests, proceed to stable release.
 
 ## Stable release steps to follow
-1. Edit the version name in the `setup.py` file
+1. Edit the version name in the `setup.py` file and `sphinx/conf.py` file
 2. Test installing your package locally by running `pip install -e .` from the project's root directory
 3. If install is successful, run unit tests in release branch
 4. If all tests pass, upload the stable release to PyPI (steps detailed below) - **⚠️ overwriting a release is basically impossible, so at this point you should be certain your package is fully functioning before uploading it**
