@@ -97,7 +97,7 @@ conda config --set anaconda_upload no
 ```
 
 Update the values in meta.yaml: 
-fn, url and sha256 need to be updated to the values of the tar.gz PyPI upload or file
+fn, url and sha256 need to be updated to the values of the tar.gz PyPI upload or file. You can find this on the package's PyPI page in the `Download files` tab.
 
 Make sure you have these channels added
 
