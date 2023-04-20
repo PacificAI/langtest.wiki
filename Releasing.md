@@ -147,6 +147,8 @@ To release on the conda-forge channel, head over to https://github.com/conda-for
 
 Fork the repo, create a PR updating the `recipe/meta.yaml` file with the latest release details.
 
+After creating the PR write the following comment: @conda-forge-admin, please rerender
+
 ## 💻 Releasing on GitHub
 
 **Step 1: Create a new tag name**
