@@ -63,7 +63,7 @@ You'll be prompted to enter your PyPI username and password.
 
 ### Setup
 
-Before you start, install anaconda-client and conda-build:
+For a first-time release, install anaconda-client and conda-build:
 
 ```bash
 conda install anaconda-client conda-build
@@ -78,7 +78,7 @@ conda login
 ### Build
 
 Create  the .tar.gz file.
-Run the following in the root of the nlptest project to create the .tar.gz file which is contained in the /dist folder.
+Run the following in the root of the nlptest project to create the .tar.gz file which is contained in the /dist folder. This is already created when creating the PyPI release.
 
 ```bash
 python setup.py sdist bdist_wheel 
@@ -142,6 +142,12 @@ Install spark-nlp by using conda:
 ```bash
 conda install -c johnsnowlabs nlptest
 ```
+
+### Release on conda-forge
+
+To release on the conda-forge channel, head over to https://github.com/conda-forge/nlptest-feedstock 
+
+Fork the repo, create a PR updating the `recipe/meta.yaml` file with the latest release details.
 
 ## 💻 Releasing on GitHub
 
