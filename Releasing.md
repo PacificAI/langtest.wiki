@@ -165,6 +165,17 @@ This has to be done well before the release is created. [Here is an example](htt
 
 **Step 5: Tick off "Create a discussion for this release"**
 
-**Step 6: Upload .tar.gz file from `dist/` folder**
+**Step 6: Publish release**
 
-**Step 7: Publish release**
+## 🕸️ Website and Docs Updates
+
+**Step 1: Change version number in sphinx docs**
+Update the version number in the `sphinx/conf.py` file and follow the instructions in the `README.md` file in the `sphinx/` folder which guide you on how to re-run all sphinx docs and automatically move the re-rendered html files to the `docs/` folder.
+
+**Step 2: Make website updates**
+If the release has affected content on the website, make sure to update the website to reflect it.
+
+**Step 3: Make demo updates**
+If the release has affected content on the demo notebooks, make sure to update them to reflect the changes.
+
+
