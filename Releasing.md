@@ -169,7 +169,7 @@ This has to be done well before the release is created. [Here is an example](htt
 
 ## 🕸️ Website and Docs Updates
 
-**Step 1: Change version number in sphinx docs**
+**Step 1: Change version number and re-render sphinx docs**
 Update the version number in the `sphinx/conf.py` file and follow the instructions in the `README.md` file in the `sphinx/` folder which guide you on how to re-run all sphinx docs and automatically move the re-rendered html files to the `docs/` folder.
 
 **Step 2: Make website updates**
