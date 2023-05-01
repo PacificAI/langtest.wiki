@@ -145,7 +145,7 @@ conda install -c johnsnowlabs nlptest
 
 To release on the conda-forge channel, head over to https://github.com/conda-forge/nlptest-feedstock 
 
-Fork the repo, create a PR updating the `recipe/meta.yaml` file with the latest release details.
+Fork the repo, create a release branch in your fork, and create a PR updating the `recipe/meta.yaml` file with the latest release details.
 
 After creating the PR send the following comment in the PR thread: `@conda-forge-admin, please rerender`
 
