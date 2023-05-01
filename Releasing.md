@@ -72,7 +72,7 @@ conda install anaconda-client conda-build
 Make sure you are logged in as JohnSnowLabs
 
 ```bash
-conda login
+anaconda login
 ```
 
 ### Build
