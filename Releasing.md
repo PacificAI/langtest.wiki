@@ -75,6 +75,13 @@ Make sure you are logged in as JohnSnowLabs
 anaconda login
 ```
 
+Make sure you have these channels added
+
+```bash
+conda config --env --add channels johnsnowlabs
+conda config --env --add channels conda-forge
+```
+
 ### Build
 
 Create  the .tar.gz file.
@@ -96,15 +103,8 @@ Turn off auto-upload:
 conda config --set anaconda_upload no
 ```
 
-Update the values in meta.yaml: 
-fn, url and sha256 need to be updated to the values of the tar.gz PyPI upload or file. You can find this on the package's PyPI page in the `Download files` tab.
-
-Make sure you have these channels added
-
-```bash
-conda config --env --add channels johnsnowlabs
-conda config --env --add channels conda-forge
-```
+Update the values in `meta.yaml`: 
+The `sha256` field need to be updated to the values of the tar.gz PyPI upload or file. You can find this on the package's PyPI page in the `Download files` tab.
 
 Build `nlptest` from the latest PyPI tar (**note: this takes ~30mns locally**):
 
