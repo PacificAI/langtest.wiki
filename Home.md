@@ -1,4 +1,4 @@
-Welcome to the `nlptest` wiki!
+Welcome to the `langtest` wiki!
 
 Here, we document internal practices for the library. You will find pages for:
 
