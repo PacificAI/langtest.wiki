@@ -19,3 +19,8 @@ Note: the `--with dev` flag will install additional dependencies that are requir
 To ensure code quality and formatting we use a combination of `black` and `flake8`. Some code style checks are performed through GitHub Actions to ensure common practices.
 
 To make the developer experience smoother with use [pre-commit](https://pre-commit.com/) to run hooks on every commit to point out code issues.
+
+The different formatting tasks can be run using poetry by for example running:
+```
+poetry run task format
+```
