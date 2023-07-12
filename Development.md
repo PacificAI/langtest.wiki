@@ -24,3 +24,11 @@ The different formatting tasks can be run using poetry by for example running:
 ```
 poetry run task format
 ```
+
+### Using langtest with 3rd party libraries
+
+As you may have seen *langtest* comes with a bunch of optional libraries. You can install the required dependency and start using the library of your choice by for example running:
+```
+poetry install --only main,dev -E openai
+```
+this way you will able to load model from the OpenAI hub.
