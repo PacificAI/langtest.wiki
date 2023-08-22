@@ -118,19 +118,20 @@ conda build .
 Create a new anaconda venv and test the package locally before uploading.       
 If this runs error free, the package an be uploaded to anaconda      
 ```bash
-conda create -n nlptest_r<version> 
-conda activate nlptest_r<version>
-conda install --use-local nlptest
+conda create -n langtest_release_<version> 
+conda activate langtest_release_<version> 
+conda install --use-local langtest
 python
-from nlptest import Harness
-Harness(task='ner', model='dslim/bert-base-NER', hub='huggingface').generate().run().report()
+from langtest import Harness
+h = Harness(task='ner', model={"model":'dslim/bert-base-NER', "hub":'huggingface'})
+h.generate().run().report()
 ```
 
 ### Upload
 Upload all python versions of the Conda package to Anaconda Cloud:
 
 ```bash
-anaconda upload ~/opt/anaconda3/conda-bld/noarch/nlptest-1.0.2-py_0.tar.bz2
+anaconda upload ~/opt/anaconda3/conda-bld/noarch/langtest-1.3.0-py_0.tar.bz2
 ```
 
 ### Install
